@@ -1,0 +1,160 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "Electoral Reforms in India: The Road Ahead",
+      "content": "As India prepares for upcoming elections, the debate around electoral reforms has intensified. Key issues include the implementation of 'One Nation, One Election', transparency in electoral bonds, and the use of technology in voting. Experts argue that these changes are crucial for strengthening the world's largest democracy.",
+      "author": "admin",
+      "date": "2026-05-22T10:00:00.000Z",
+      "category": "Elections",
+      "views": 1540
+    },
+    {
+      "id": "2",
+      "title": "The Evolution of Federalism: Centre-State Relations",
+      "content": "Centre-state relations remain a cornerstone of Indian politics. Recent discussions have focused on fiscal federalism, the role of Governors, and the distribution of GST revenue. Balancing the power between the central government and regional states is vital for maintaining national unity while respecting local diversity.",
+      "author": "john_doe",
+      "date": "2026-05-21T14:30:00.000Z",
+      "category": "Governance",
+      "views": 980
+    },
+    {
+      "id": "3",
+      "title": "Economic Policies and the 'Atmanirbhar Bharat' Vision",
+      "content": "The 'Atmanirbhar Bharat' (Self-Reliant India) initiative has become a central theme in economic policy. This post explores how political decisions are driving local manufacturing, reducing import dependency, and creating jobs in sectors like electronics and defense. How effective has the implementation been so far?",
+      "author": "jane_smith",
+      "date": "2026-05-20T09:00:00.000Z",
+      "category": "Economy",
+      "views": 2100
+    },
+    {
+      "id": "4",
+      "title": "Digital India: Sovereignty in the Age of Big Tech",
+      "content": "With the rise of data as the 'new oil', India's political stance on data localization and digital sovereignty is under the spotlight. The government's push for indigenous apps and stricter regulations for global tech giants aims to protect citizen data while fostering a local tech ecosystem.",
+      "author": "admin",
+      "date": "2026-05-19T11:15:00.000Z",
+      "category": "Technology",
+      "views": 1250
+    },
+    {
+      "id": "5",
+      "title": "Environmental Governance: Climate Change Policies",
+      "content": "India's commitment to net-zero emissions by 2070 is a major political driver. This article discusses the transition to renewable energy, the challenge of air pollution in northern cities, and how political leadership is balancing industrial growth with environmental sustainability goals.",
+      "author": "john_doe",
+      "date": "2026-05-18T16:45:00.000Z",
+      "category": "Environment",
+      "views": 860
+    },
+    {
+      "id": "6",
+      "title": "Women in Indian Politics: Breaking the Glass Ceiling",
+      "content": "The passage of the Women's Reservation Bill is a historic milestone. We examine the impact this will have on local and national governance, the challenges faced by women leaders in grassroots politics, and how representation is shifting the political agenda toward more inclusive social policies.",
+      "author": "jane_smith",
+      "date": "2026-05-17T08:30:00.000Z",
+      "category": "Social Issues",
+      "views": 1700
+    },
+    {
+      "id": "7",
+      "title": "Education Policy: Reforming the Indian Classroom",
+      "content": "The National Education Policy (NEP) is being implemented across various states. Politically, this has sparked debates on language use in schools, curriculum changes, and the privatization of higher education. This post analyzes the progress of these reforms and their long-term impact on the youth.",
+      "author": "admin",
+      "date": "2026-05-16T13:20:00.000Z",
+      "category": "Education",
+      "views": 1120
+    },
+    {
+      "id": "8",
+      "title": "Infrastructure Boom: Connecting the Bharat",
+      "content": "The political focus on 'Gati Shakti' and massive infrastructure projects like expressways and high-speed rail is visible across the country. We look at the political motivations behind these projects and how they are changing the economic landscape of rural and semi-urban India.",
+      "author": "jane_smith",
+      "date": "2026-05-15T10:00:00.000Z",
+      "category": "Infrastructure",
+      "views": 1340
+    },
+    {
+      "id": "9",
+      "title": "Foreign Policy: India's Role in a Multipolar World",
+      "content": "From G20 presidency to active participation in QUAD and BRICS, India's foreign policy is becoming increasingly proactive. This article discusses how domestic political stability allows India to navigate complex global geopolitics and advocate for the interests of the Global South.",
+      "author": "john_doe",
+      "date": "2026-05-14T15:00:00.000Z",
+      "category": "Foreign Policy",
+      "views": 1950
+    },
+    {
+      "id": "10",
+      "title": "Agrarian Politics: Addressing Farmer Concerns",
+      "content": "Farmers' issues continue to be a significant political factor. This post explores the debates over Minimum Support Price (MSP), agricultural subsidies, and the need for modernization in the farming sector to ensure food security and improve rural livelihoods.",
+      "author": "admin",
+      "date": "2026-05-13T12:00:00.000Z",
+      "category": "Agriculture",
+      "views": 1420
+    },
+    {
+      "id": "11",
+      "title": "Healthcare Reform: Ayushman Bharat and Beyond",
+      "content": "Providing affordable healthcare to 1.4 billion people is a monumental political challenge. We analyze the successes of the Ayushman Bharat scheme, the expansion of medical colleges, and the focus on digital health IDs in transforming the Indian healthcare landscape.",
+      "author": "jane_smith",
+      "date": "2026-05-12T09:45:00.000Z",
+      "category": "Healthcare",
+      "views": 670
+    },
+    {
+      "id": "12",
+      "title": "Digital Transformation of Judiciary and Police",
+      "content": "Reforming the legal and law enforcement systems is a key political priority. This article covers the digitization of court records, the implementation of new criminal laws, and how technology is being used to improve transparency and reduce pendency in the Indian judicial system.",
+      "author": "john_doe",
+      "date": "2026-05-11T14:10:00.000Z",
+      "category": "Legal",
+      "views": 1180
+    },
+    {
+      "id": "VlKoGosjY-g",
+      "title": "GTA VI",
+      "content": "uywegfuyswgf",
+      "category": "Games",
+      "author": "Prince Nayi",
+      "date": "2026-05-22T05:00:41.463Z",
+      "views": 0
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "password",
+      "joinedDate": "2026-01-01T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "username": "john_doe",
+      "password": "password",
+      "joinedDate": "2026-02-15T14:30:00.000Z"
+    },
+    {
+      "id": "3",
+      "username": "jane_smith",
+      "password": "password",
+      "joinedDate": "2026-03-20T09:00:00.000Z"
+    },
+    {
+      "id": "PtxbKUGdc3g",
+      "username": "dhruv",
+      "password": "12345",
+      "joinedDate": "2026-05-22T04:52:02.868Z"
+    },
+    {
+      "id": "xy34Rrh84jg",
+      "username": "amit",
+      "password": "12345",
+      "joinedDate": "2026-05-22T04:54:09.635Z"
+    },
+    {
+      "id": "kMqR3XebSKQ",
+      "username": "Prince Nayi",
+      "password": "Pri77",
+      "joinedDate": "2026-05-22T04:59:58.981Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
